@@ -1,7 +1,7 @@
 # SQL Interview Preparation Guide
 
 ---
-
+ 
 
 ### Schema covered
 

@@ -2729,6 +2729,7 @@ immutable nested state
 safe getters
 ```
 
+
 ### One-line interview answer
 
 > **A custom immutable class is a class whose observable state cannot change after construction. Typically, we make the class final, fields private and final, initialize them in the constructor, provide no setters, and use defensive copies or immutable collections for mutable fields. We also need to consider nested mutable objects, arrays, inheritance, serialization, and equality/hash-code behavior.**
